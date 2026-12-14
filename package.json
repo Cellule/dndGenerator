@@ -34,9 +34,12 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
     "oxfmt": "^0.82.0",
-    "oxlint": "^1.93.0",
+    "oxlint": "^1.97.0",
     "oxlint-plugin-organize-imports": "^0.2.0",
     "typescript": "^7.0.2",
     "vite": "^8.4.1"
+  },
+  "allowScripts": {
+    "fsevents@2.3.3": true
   }
 }
