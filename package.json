@@ -38,5 +38,8 @@
     "oxlint-plugin-organize-imports": "^0.2.0",
     "typescript": "^7.0.2",
     "vite": "^8.4.1"
+  },
+  "allowScripts": {
+    "fsevents@2.3.3": true
   }
 }
