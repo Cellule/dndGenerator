@@ -2,7 +2,11 @@
 # Keep node in sync with .nvmrc.
 
 [tools]
-node = "26.13.0" # keep in sync with .nvmrc
+node = "26.15.1" # keep in sync with .nvmrc
 
 [settings]
 lockfile = true
+
+[tasks]
+setup = "npm i && npx playwright install --with-deps chromium"
+ci = "npm i && npm run build && npm run lint && npm run fmt && npm run test:e2e"
